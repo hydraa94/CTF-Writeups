@@ -4,14 +4,13 @@ tags:
   - picoCTF
   - web-exploitation
 ---
-
 # Cylab (picoCTF) - Old Sessions
 
-> Category: Web Exploitation
-> Difficulty: Easy
+> Category: Web Exploitation <br>
+> Difficulty: Easy <br>
 > Hints:
-> ||Do you know how to use the web inspector?||
-> ||Where are cookies stored?||
+> - Do you know how to use the web inspector?
+> - Where are cookies stored?
 
 ![{E0C2101E-BFA1-465F-84AD-951F837713B2}](https://hackmd.io/_uploads/HJKu5Pg_ze.png)
 
