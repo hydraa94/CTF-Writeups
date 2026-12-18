@@ -24,6 +24,7 @@ This then allows an attacker using the same browser later to access the user’s
 So, first of all we need to launch the instance first. So that the Web Challenge can be accessed.
 
 ![{AEF2C9A0-AFEF-4C47-A0C1-62F54DDA7533}](https://hackmd.io/_uploads/rka1ovgOzl.png)
+
 After we launch the instance, the web give us new description to read.
 
 *`Your friend tells you to check out a new social media platform he built a few years ago. Although its still under development, he said the site is almost complete. He also mentioned that he hates constantly logging into sites, and so has made his page that 'once you login, you never have to log-out again'!`*
