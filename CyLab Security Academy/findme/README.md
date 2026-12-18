@@ -19,6 +19,7 @@ Additional details will be available after launching your challenge instance.
 
 ## Solving Steps
 Jadi disini saat kita launch instance nya, kita akan diberi sebuah web dengan tampilan awal sebuah login form,
+
 ![image](https://hackmd.io/_uploads/HkUFw6itWe.png)
 
 Kita bisa masukkan `test` sebagai username dan `test!` sebagai password untuk login, seperti yang dikatakan di deskripsi challenge.
@@ -34,7 +35,8 @@ Untuk dapatkan flagnya, pertama kita bisa buka webnya di burp suite browser dulu
 ![image](https://hackmd.io/_uploads/r1Niu6iFZe.png)
 
 Disini terlihat bahwa kita sudah 2 kali di redirect saat login.
-Jika kita cek pada masing - masing URL redirect nya, kita akan mendapati bahwa id pagenya di encode dengan base64. 
+
+Jika kita cek pada masing - masing URL redirect nya, kita akan mendapati bahwa id pagenya di encode dengan base64.
 
 ![image](https://hackmd.io/_uploads/HJgetpst-l.png)
 
