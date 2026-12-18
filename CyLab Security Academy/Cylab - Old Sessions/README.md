@@ -32,22 +32,23 @@ It's basically the "lore" or backstory of the web itself.
 It says that the developer built a new social media, and he tired of logging in again and again into the sites. Thats why he made a social media that let people login for only once, then we can just step into that site again and again without ever logging in again later.
 
 And yeah lets try it by accessing it, first we gonna need to make account first,
+
 ![{820C3969-5CAF-460C-B5E3-5B3E5FEA9156}](https://hackmd.io/_uploads/BkQkhwxuMl.png)
 
 Then we'll need to login,
+
 ![{B91543DD-0077-4C73-8F4B-78208CF50209}](https://hackmd.io/_uploads/BJMf2Dl_Gg.png)
 
 Here's what we got first after logging in into this website,
+
 ![{96725A23-816D-4B7F-BDFE-9BF564351855}](https://hackmd.io/_uploads/SyYEnPedzl.png)
 
 We see some comments from other users(ofc its fake users).
 There's 2 interesting comments there.
-> 1. User: mary_jones_8992
-Datetime: 2024-2-20 14:50
-Comment: Hey I found a strange page at /sessions
-> 2. User: Admin
-Datetime: 2023-01-02 07:45
-Comment: Hello world!
+> 1. User: mary_jones_8992 : Datetime: 2024-2-20 14:50
+	Comment: Hey I found a strange page at /sessions
+> 2. User: Admin : Datetime: 2023-01-02 07:45
+	Comment: Hello world!
 
 It says that there's strange page on the `/sessions` path.
 Then there's other comment that belong to Admin user.
@@ -55,15 +56,18 @@ That means, there's Admin user in here. And from what the developer said bout th
 And it could possibly be stored under the `/sessions` path.
 
 We gonna check for it. First we gonna open that `/session` path,
+
 ![{B19EE979-578E-4BB7-B431-0D31D32BF018}](https://hackmd.io/_uploads/BJTcpDe_Ge.png)
 
 
 And yeah, here it is. The Admin session that we're lookin for.
 We just need to copy it then paste it into our cookie session, then refresh the page to see what wil happen next. Im using Cookie-Editor web extension for this step, you can use DevTools if u dont install the extension yet,
+
 ![image](https://hackmd.io/_uploads/rkGeCPeufl.png)
 ![image](https://hackmd.io/_uploads/BkrlRvldzl.png)
 
 After that, we gonna save it then refresh the home or index page,
+
 ![{F37E53F7-2A50-4ED6-AAFE-54ECFB497A9D}](https://hackmd.io/_uploads/BJ94Rwg_Gl.png)
 
 ![{B6F98C57-471D-46F8-B907-53F512CBF0F1}](https://hackmd.io/_uploads/ry7U0vedMx.png)
